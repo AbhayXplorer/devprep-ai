@@ -1,7 +1,11 @@
 // API helper utility to communicate with the Express backend
 // Includes a local storage fallback simulation for offline mode.
 
-const API_BASE = '/api';
+// Change 'devprep-api' to match your Render Web Service name if it differs
+const API_BASE = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
+  ? '/api'
+  : 'https://devprep-api.onrender.com/api';
+
 
 // Retrieve token from local storage
 const getHeaders = () => {
