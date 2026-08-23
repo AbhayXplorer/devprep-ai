@@ -4,7 +4,7 @@
 // Change 'devprep-api' to match your Render Web Service name if it differs
 const API_BASE = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
   ? '/api'
-  : 'https://devprep-api.onrender.com/api';
+  : 'https://devprep-ai-hbon.onrender.com/api';
 
 
 // Retrieve token from local storage
